@@ -1,0 +1,9 @@
+name: Öneri
+description: Yeni örnek, eksik konu veya netleştirme
+title: "docs: "
+body:
+  - type: textarea
+    attributes:
+      label: Öneri
+    validations:
+      required: true

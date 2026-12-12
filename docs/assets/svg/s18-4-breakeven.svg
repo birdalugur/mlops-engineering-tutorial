@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img">
+  <title>API ve kendi barındırma</title>
+  <desc>Başabaş noktası GPU saati ve doluluğa bağlıdır.</desc>
+  <defs>
+    <marker id="s184breakeven-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3F51B5"/>
+    </marker>
+  </defs>
+  
+<style>
+  .d-bg { fill: var(--diagram-bg, #F6F7FB); }
+  .d-fg { fill: var(--diagram-fg, #1B2437); }
+  .d-muted { fill: var(--diagram-muted, #4A5568); }
+  .d-line { stroke: var(--diagram-line, #C5CDD8); }
+  .d-cardstroke { stroke: var(--diagram-stroke, #D5DBE6); }
+  text { font-family: Inter, Roboto, "Segoe UI", system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg:not(.svg-inline) .d-bg { fill: #1B2130; }
+    svg:not(.svg-inline) .d-fg { fill: #E8EAF0; }
+    svg:not(.svg-inline) .d-muted { fill: #C5CAD6; }
+    svg:not(.svg-inline) .d-line { stroke: #3A4458; }
+    svg:not(.svg-inline) .d-cardstroke { stroke: #3A4458; }
+  }
+</style>
+
+  <rect x="0.0" y="0.0" width="1200.0" height="420.0" rx="0" fill="#F6F7FB" stroke="none" stroke-width="0" class="d-bg"/>
+  <rect x="8.0" y="8.0" width="1184.0" height="404.0" rx="16" fill="none" stroke="#D5DBE6" stroke-width="1.5" class="d-cardstroke"/>
+  <text x="40.0" y="48.0" font-size="26" font-weight="700" text-anchor="start" class="d-fg">API ve kendi barındırma</text>
+  <text x="40.0" y="76.0" font-size="15" font-weight="400" text-anchor="start" class="d-muted">Göreli aylık maliyet, trafik arttıkça</text>
+  <text x="40.0" y="142.0" font-size="15" font-weight="600" text-anchor="start" class="d-fg">düşük trafik API</text>
+  <rect x="280.0" y="120.0" width="760.0" height="32.0" rx="8" fill="#E3E7F0" stroke="none" stroke-width="0"/>
+  <rect x="280.0" y="120.0" width="108.6" height="32.0" rx="8" fill="#00838F" stroke="none" stroke-width="0"/>
+  <text x="1052.0" y="142.0" font-size="15" font-weight="700" text-anchor="start" class="d-fg">20</text>
+  <text x="40.0" y="194.0" font-size="15" font-weight="600" text-anchor="start" class="d-fg">orta API</text>
+  <rect x="280.0" y="172.0" width="760.0" height="32.0" rx="8" fill="#E3E7F0" stroke="none" stroke-width="0"/>
+  <rect x="280.0" y="172.0" width="380.0" height="32.0" rx="8" fill="#1565C0" stroke="none" stroke-width="0"/>
+  <text x="1052.0" y="194.0" font-size="15" font-weight="700" text-anchor="start" class="d-fg">70</text>
+  <text x="40.0" y="246.0" font-size="15" font-weight="600" text-anchor="start" class="d-fg">yüksek API</text>
+  <rect x="280.0" y="224.0" width="760.0" height="32.0" rx="8" fill="#E3E7F0" stroke="none" stroke-width="0"/>
+  <rect x="280.0" y="224.0" width="760.0" height="32.0" rx="8" fill="#C62828" stroke="none" stroke-width="0"/>
+  <text x="1052.0" y="246.0" font-size="15" font-weight="700" text-anchor="start" class="d-fg">140</text>
+  <text x="40.0" y="298.0" font-size="15" font-weight="600" text-anchor="start" class="d-fg">kendi GPU</text>
+  <rect x="280.0" y="276.0" width="760.0" height="32.0" rx="8" fill="#E3E7F0" stroke="none" stroke-width="0"/>
+  <rect x="280.0" y="276.0" width="434.3" height="32.0" rx="8" fill="#E64A19" stroke="none" stroke-width="0"/>
+  <text x="1052.0" y="298.0" font-size="15" font-weight="700" text-anchor="start" class="d-fg">80</text>
+  <text x="40.0" y="396.0" font-size="13" font-weight="500" text-anchor="start" class="d-muted">Başabaş noktası GPU saati ve doluluğa bağlıdır.</text>
+</svg>

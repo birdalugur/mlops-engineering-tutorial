@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img">
+  <title>Platform katmanları</title>
+  <desc>Altın yol, yeni ekibi on beş dakikada iskelete çıkarır.</desc>
+  <defs>
+    <marker id="s151platformkatman-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3F51B5"/>
+    </marker>
+  </defs>
+  
+<style>
+  .d-bg { fill: var(--diagram-bg, #F6F7FB); }
+  .d-fg { fill: var(--diagram-fg, #1B2437); }
+  .d-muted { fill: var(--diagram-muted, #4A5568); }
+  .d-line { stroke: var(--diagram-line, #C5CDD8); }
+  .d-cardstroke { stroke: var(--diagram-stroke, #D5DBE6); }
+  text { font-family: Inter, Roboto, "Segoe UI", system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg:not(.svg-inline) .d-bg { fill: #1B2130; }
+    svg:not(.svg-inline) .d-fg { fill: #E8EAF0; }
+    svg:not(.svg-inline) .d-muted { fill: #C5CAD6; }
+    svg:not(.svg-inline) .d-line { stroke: #3A4458; }
+    svg:not(.svg-inline) .d-cardstroke { stroke: #3A4458; }
+  }
+</style>
+
+  <rect x="0.0" y="0.0" width="1200.0" height="640.0" rx="0" fill="#F6F7FB" stroke="none" stroke-width="0" class="d-bg"/>
+  <rect x="8.0" y="8.0" width="1184.0" height="624.0" rx="16" fill="none" stroke="#D5DBE6" stroke-width="1.5" class="d-cardstroke"/>
+  <text x="40.0" y="48.0" font-size="26" font-weight="700" text-anchor="start" class="d-fg">Platform katmanları</text>
+  <text x="40.0" y="76.0" font-size="15" font-weight="400" text-anchor="start" class="d-muted">Portal, yolu saklar; yolu yok etmez</text>
+  <rect x="360.0" y="120.0" width="480.0" height="70.0" rx="10" fill="#E64A19" stroke="none" stroke-width="0"/>
+  <text x="384.0" y="150.0" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Geliştirici portalı</text>
+  <text x="384.0" y="174.0" font-size="14" font-weight="500" text-anchor="start" fill="#F5F5F5">şablon, katalog, sahip</text>
+  <rect x="290.0" y="200.0" width="620.0" height="70.0" rx="10" fill="#3F51B5" stroke="none" stroke-width="0"/>
+  <text x="314.0" y="230.0" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Orkestrasyon</text>
+  <text x="314.0" y="254.0" font-size="14" font-weight="500" text-anchor="start" fill="#F5F5F5">hat, registry, eval</text>
+  <rect x="220.0" y="280.0" width="760.0" height="70.0" rx="10" fill="#00838F" stroke="none" stroke-width="0"/>
+  <text x="244.0" y="310.0" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Hesaplama</text>
+  <text x="244.0" y="334.0" font-size="14" font-weight="500" text-anchor="start" fill="#F5F5F5">kuyruk, GPU, namespace</text>
+  <rect x="150.0" y="360.0" width="900.0" height="70.0" rx="10" fill="#00695C" stroke="none" stroke-width="0"/>
+  <text x="174.0" y="390.0" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Depolama</text>
+  <text x="174.0" y="414.0" font-size="14" font-weight="500" text-anchor="start" fill="#F5F5F5">nesne, özellik, vektör</text>
+  <text x="40.0" y="616.0" font-size="13" font-weight="500" text-anchor="start" class="d-muted">Altın yol, yeni ekibi on beş dakikada iskelete çıkarır.</text>
+</svg>

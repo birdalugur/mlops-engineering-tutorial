@@ -1,0 +1,19 @@
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: require-signed-images
+spec:
+  validationFailureAction: Enforce
+  background: false
+  rules:
+    - name: check-image-signature-annotation
+      match:
+        any:
+          - resources:
+              kinds: ["Pod"]
+      validate:
+        message: İmaj cosign imzası olmadan kabul edilmez.
+        pattern:
+          metadata:
+            annotations:
+              mlops.dev/signed: "true"

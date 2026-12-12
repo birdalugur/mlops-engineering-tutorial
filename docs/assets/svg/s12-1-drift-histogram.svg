@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img">
+  <title>Veri dağılımı kayması</title>
+  <desc>Histogram kayması tek başına concept drift kanıtı değildir.</desc>
+  <defs>
+    <marker id="s121drifthistogram-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3F51B5"/>
+    </marker>
+  </defs>
+  
+<style>
+  .d-bg { fill: var(--diagram-bg, #F6F7FB); }
+  .d-fg { fill: var(--diagram-fg, #1B2437); }
+  .d-muted { fill: var(--diagram-muted, #4A5568); }
+  .d-line { stroke: var(--diagram-line, #C5CDD8); }
+  .d-cardstroke { stroke: var(--diagram-stroke, #D5DBE6); }
+  text { font-family: Inter, Roboto, "Segoe UI", system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg:not(.svg-inline) .d-bg { fill: #1B2130; }
+    svg:not(.svg-inline) .d-fg { fill: #E8EAF0; }
+    svg:not(.svg-inline) .d-muted { fill: #C5CAD6; }
+    svg:not(.svg-inline) .d-line { stroke: #3A4458; }
+    svg:not(.svg-inline) .d-cardstroke { stroke: #3A4458; }
+  }
+</style>
+
+  <rect x="0.0" y="0.0" width="1200.0" height="520.0" rx="0" fill="#F6F7FB" stroke="none" stroke-width="0" class="d-bg"/>
+  <rect x="8.0" y="8.0" width="1184.0" height="504.0" rx="16" fill="none" stroke="#D5DBE6" stroke-width="1.5" class="d-cardstroke"/>
+  <text x="40.0" y="48.0" font-size="26" font-weight="700" text-anchor="start" class="d-fg">Veri dağılımı kayması</text>
+  <text x="40.0" y="76.0" font-size="15" font-weight="400" text-anchor="start" class="d-muted">Referans ile canlı pencere</text>
+  <line x1="120.0" y1="140.0" x2="120.0" y2="400.0" stroke="#455A64" stroke-width="2" stroke-linecap="round"/>
+  <line x1="120.0" y1="400.0" x2="1100.0" y2="400.0" stroke="#455A64" stroke-width="2" stroke-linecap="round"/>
+  <rect x="160.0" y="391.6" width="26.0" height="8.4" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="188.0" y="395.8" width="26.0" height="4.2" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="228.0" y="379.0" width="26.0" height="21.0" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="256.0" y="391.6" width="26.0" height="8.4" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="296.0" y="349.6" width="26.0" height="50.4" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="324.0" y="383.2" width="26.0" height="16.8" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="364.0" y="307.6" width="26.0" height="92.4" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="392.0" y="366.4" width="26.0" height="33.6" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="432.0" y="253.0" width="26.0" height="147.0" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="460.0" y="341.2" width="26.0" height="58.8" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="500.0" y="198.4" width="26.0" height="201.6" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="528.0" y="307.6" width="26.0" height="92.4" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="568.0" y="169.0" width="26.0" height="231.0" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="596.0" y="265.6" width="26.0" height="134.4" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="636.0" y="198.4" width="26.0" height="201.6" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="664.0" y="223.6" width="26.0" height="176.4" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="704.0" y="253.0" width="26.0" height="147.0" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="732.0" y="190.0" width="26.0" height="210.0" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="772.0" y="307.6" width="26.0" height="92.4" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="800.0" y="198.4" width="26.0" height="201.6" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="840.0" y="349.6" width="26.0" height="50.4" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="868.0" y="248.8" width="26.0" height="151.2" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="908.0" y="379.0" width="26.0" height="21.0" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="936.0" y="307.6" width="26.0" height="92.4" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="976.0" y="391.6" width="26.0" height="8.4" rx="4" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="1004.0" y="349.6" width="26.0" height="50.4" rx="4" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.85"/>
+  <rect x="140.0" y="430.0" width="18.0" height="18.0" rx="4" fill="#3F51B5" stroke="none" stroke-width="0"/>
+  <text x="168.0" y="445.0" font-size="15" font-weight="600" text-anchor="start" class="d-fg">Referans pencere (eğitim)</text>
+  <rect x="520.0" y="430.0" width="18.0" height="18.0" rx="4" fill="#E64A19" stroke="none" stroke-width="0"/>
+  <text x="548.0" y="445.0" font-size="15" font-weight="600" text-anchor="start" class="d-fg">Canlı pencere (kayan)</text>
+  <text x="600.0" y="160.0" font-size="14" font-weight="700" text-anchor="middle" fill="#E64A19">kayma</text>
+  <text x="40.0" y="496.0" font-size="13" font-weight="500" text-anchor="start" class="d-muted">Çubuklar sentetik dağılımdır; PSI/KS eşiği modül metninde açıklanır.</text>
+</svg>

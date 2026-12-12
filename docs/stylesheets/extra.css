@@ -1,0 +1,75 @@
+:root {
+  --diagram-bg: #f6f7fb;
+  --diagram-fg: #1b2437;
+  --diagram-muted: #4a5568;
+  --diagram-line: #c5cdd8;
+  --diagram-stroke: #d5dbe6;
+}
+
+[data-md-color-scheme="slate"] {
+  --diagram-bg: #1b2130;
+  --diagram-fg: #e8eaf0;
+  --diagram-muted: #c5cad6;
+  --diagram-line: #3a4458;
+  --diagram-stroke: #3a4458;
+}
+
+.md-typeset svg.svg-inline {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1rem 0;
+  border-radius: 12px;
+}
+
+.md-typeset figure {
+  margin: 1.2rem 0 1.6rem;
+}
+
+.md-typeset figcaption,
+.md-typeset .figure-caption {
+  font-size: 0.85rem;
+  color: var(--md-default-fg-color--light);
+  margin-top: 0.35rem;
+}
+
+.md-typeset .mermaid {
+  cursor: zoom-in;
+  overflow-x: auto;
+  background: var(--diagram-bg);
+  border: 1px solid var(--diagram-stroke);
+  border-radius: 12px;
+  padding: 0.75rem;
+}
+
+.mlops-zoom {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 14, 24, 0.72);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.mlops-zoom svg,
+.mlops-zoom .mermaid {
+  max-width: min(1200px, 96vw);
+  max-height: 90vh;
+  background: var(--diagram-bg);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.md-typeset .task-list-item input[type="checkbox"] {
+  pointer-events: auto;
+}
+
+@media print {
+  .md-sidebar,
+  .md-header,
+  .md-footer {
+    display: none;
+  }
+}

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img">
+  <title>Yetkinlik radarı</title>
+  <desc>Derinlik bir eksende, farkındalık diğerlerinde.</desc>
+  <defs>
+    <marker id="s201radar-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3F51B5"/>
+    </marker>
+  </defs>
+  
+<style>
+  .d-bg { fill: var(--diagram-bg, #F6F7FB); }
+  .d-fg { fill: var(--diagram-fg, #1B2437); }
+  .d-muted { fill: var(--diagram-muted, #4A5568); }
+  .d-line { stroke: var(--diagram-line, #C5CDD8); }
+  .d-cardstroke { stroke: var(--diagram-stroke, #D5DBE6); }
+  text { font-family: Inter, Roboto, "Segoe UI", system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg:not(.svg-inline) .d-bg { fill: #1B2130; }
+    svg:not(.svg-inline) .d-fg { fill: #E8EAF0; }
+    svg:not(.svg-inline) .d-muted { fill: #C5CAD6; }
+    svg:not(.svg-inline) .d-line { stroke: #3A4458; }
+    svg:not(.svg-inline) .d-cardstroke { stroke: #3A4458; }
+  }
+</style>
+
+  <rect x="0.0" y="0.0" width="1200.0" height="680.0" rx="0" fill="#F6F7FB" stroke="none" stroke-width="0" class="d-bg"/>
+  <rect x="8.0" y="8.0" width="1184.0" height="664.0" rx="16" fill="none" stroke="#D5DBE6" stroke-width="1.5" class="d-cardstroke"/>
+  <text x="40.0" y="48.0" font-size="26" font-weight="700" text-anchor="start" class="d-fg">Yetkinlik radarı</text>
+  <text x="40.0" y="76.0" font-size="15" font-weight="400" text-anchor="start" class="d-muted">İlanlarda tekrar eden eksenler</text>
+  <polygon points="470.0,327.5 515.5,353.8 515.5,406.2 470.0,432.5 424.5,406.2 424.5,353.8" fill="none" stroke="#CFD8DC" stroke-width="1"/>
+  <polygon points="470.0,275.0 560.9,327.5 560.9,432.5 470.0,485.0 379.1,432.5 379.1,327.5" fill="none" stroke="#CFD8DC" stroke-width="1"/>
+  <polygon points="470.0,222.5 606.4,301.2 606.4,458.8 470.0,537.5 333.6,458.8 333.6,301.3" fill="none" stroke="#CFD8DC" stroke-width="1"/>
+  <polygon points="470.0,170.0 651.9,275.0 651.9,485.0 470.0,590.0 288.1,485.0 288.1,275.0" fill="none" stroke="#CFD8DC" stroke-width="1"/>
+  <line x1="470.0" y1="380.0" x2="470.0" y2="170.0" stroke="#B0BEC5" stroke-width="1" stroke-linecap="round"/>
+  <text x="470.0" y="142.0" font-size="14" font-weight="600" text-anchor="middle" class="d-fg">Python</text>
+  <line x1="470.0" y1="380.0" x2="651.9" y2="275.0" stroke="#B0BEC5" stroke-width="1" stroke-linecap="round"/>
+  <text x="676.1" y="261.0" font-size="14" font-weight="600" text-anchor="middle" class="d-fg">Docker</text>
+  <line x1="470.0" y1="380.0" x2="651.9" y2="485.0" stroke="#B0BEC5" stroke-width="1" stroke-linecap="round"/>
+  <text x="676.1" y="499.0" font-size="14" font-weight="600" text-anchor="middle" class="d-fg">Kubernetes</text>
+  <line x1="470.0" y1="380.0" x2="470.0" y2="590.0" stroke="#B0BEC5" stroke-width="1" stroke-linecap="round"/>
+  <text x="470.0" y="618.0" font-size="14" font-weight="600" text-anchor="middle" class="d-fg">CI/CD</text>
+  <line x1="470.0" y1="380.0" x2="288.1" y2="485.0" stroke="#B0BEC5" stroke-width="1" stroke-linecap="round"/>
+  <text x="263.9" y="499.0" font-size="14" font-weight="600" text-anchor="middle" class="d-fg">Bulut</text>
+  <line x1="470.0" y1="380.0" x2="288.1" y2="275.0" stroke="#B0BEC5" stroke-width="1" stroke-linecap="round"/>
+  <text x="263.9" y="261.0" font-size="14" font-weight="600" text-anchor="middle" class="d-fg">LLM</text>
+  <polygon points="470.0,170.0 615.5,296.0 615.5,464.0 470.0,548.0 360.9,443.0 324.5,296.0" fill="#3F51B5" stroke="#3F51B5" stroke-width="2.5" opacity="0.28"/>
+  <polygon points="470.0,170.0 615.5,296.0 615.5,464.0 470.0,548.0 360.9,443.0 324.5,296.0" fill="none" stroke="#3F51B5" stroke-width="2.5"/>
+  <polygon points="470.0,212.0 579.1,317.0 542.7,422.0 470.0,506.0 397.3,422.0 397.3,338.0" fill="#E64A19" stroke="#E64A19" stroke-width="2.5" opacity="0.28"/>
+  <polygon points="470.0,212.0 579.1,317.0 542.7,422.0 470.0,506.0 397.3,422.0 397.3,338.0" fill="none" stroke="#E64A19" stroke-width="2.5"/>
+  <rect x="820.0" y="180.0" width="18.0" height="18.0" rx="4" fill="#3F51B5" stroke="none" stroke-width="0"/>
+  <text x="848.0" y="195.0" font-size="15" font-weight="600" text-anchor="start" class="d-fg">Hedef profil</text>
+  <rect x="820.0" y="212.0" width="18.0" height="18.0" rx="4" fill="#E64A19" stroke="none" stroke-width="0"/>
+  <text x="848.0" y="227.0" font-size="15" font-weight="600" text-anchor="start" class="d-fg">Tipik başlangıç</text>
+  <text x="820.0" y="264.0" font-size="13" font-weight="500" text-anchor="start" class="d-muted">Ölçek 0–5</text>
+  <text x="40.0" y="656.0" font-size="13" font-weight="500" text-anchor="start" class="d-muted">Derinlik bir eksende, farkındalık diğerlerinde.</text>
+</svg>

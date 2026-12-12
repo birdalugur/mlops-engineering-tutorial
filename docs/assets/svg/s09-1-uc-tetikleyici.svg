@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img">
+  <title>Üç tetikleyici</title>
+  <desc>Tek pipeline her değişikliği taşıyamaz.</desc>
+  <defs>
+    <marker id="s091uctetikleyici-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3F51B5"/>
+    </marker>
+  </defs>
+  
+<style>
+  .d-bg { fill: var(--diagram-bg, #F6F7FB); }
+  .d-fg { fill: var(--diagram-fg, #1B2437); }
+  .d-muted { fill: var(--diagram-muted, #4A5568); }
+  .d-line { stroke: var(--diagram-line, #C5CDD8); }
+  .d-cardstroke { stroke: var(--diagram-stroke, #D5DBE6); }
+  text { font-family: Inter, Roboto, "Segoe UI", system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg:not(.svg-inline) .d-bg { fill: #1B2130; }
+    svg:not(.svg-inline) .d-fg { fill: #E8EAF0; }
+    svg:not(.svg-inline) .d-muted { fill: #C5CAD6; }
+    svg:not(.svg-inline) .d-line { stroke: #3A4458; }
+    svg:not(.svg-inline) .d-cardstroke { stroke: #3A4458; }
+  }
+</style>
+
+  <rect x="0.0" y="0.0" width="1200.0" height="680.0" rx="0" fill="#F6F7FB" stroke="none" stroke-width="0" class="d-bg"/>
+  <rect x="8.0" y="8.0" width="1184.0" height="664.0" rx="16" fill="none" stroke="#D5DBE6" stroke-width="1.5" class="d-cardstroke"/>
+  <text x="40.0" y="48.0" font-size="26" font-weight="700" text-anchor="start" class="d-fg">Üç tetikleyici</text>
+  <text x="40.0" y="76.0" font-size="15" font-weight="400" text-anchor="start" class="d-muted">Kod, veri ve model ayrı hatları uyandırır</text>
+  <rect x="40.0" y="110.0" width="540.0" height="240.0" rx="16" fill="#3F51B5" stroke="none" stroke-width="0" opacity="0.12"/>
+  <rect x="40.0" y="110.0" width="12.0" height="240.0" rx="6" fill="#3F51B5" stroke="none" stroke-width="0"/>
+  <text x="72.0" y="152.0" font-size="20" font-weight="700" text-anchor="start" fill="#3F51B5">Kod</text>
+  <text x="72.0" y="190.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">Pull request: lint, test, küçük veri ile smoke eğitim,</text>
+  <text x="72.0" y="212.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">imaj.</text>
+  <rect x="620.0" y="110.0" width="540.0" height="240.0" rx="16" fill="#00838F" stroke="none" stroke-width="0" opacity="0.12"/>
+  <rect x="620.0" y="110.0" width="12.0" height="240.0" rx="6" fill="#00838F" stroke="none" stroke-width="0"/>
+  <text x="652.0" y="152.0" font-size="20" font-weight="700" text-anchor="start" fill="#00838F">Veri</text>
+  <text x="652.0" y="190.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">Yeni sürüm veya kalite olayı: doğrula, gerekirse CT.</text>
+  <rect x="40.0" y="380.0" width="540.0" height="240.0" rx="16" fill="#E64A19" stroke="none" stroke-width="0" opacity="0.12"/>
+  <rect x="40.0" y="380.0" width="12.0" height="240.0" rx="6" fill="#E64A19" stroke="none" stroke-width="0"/>
+  <text x="72.0" y="422.0" font-size="20" font-weight="700" text-anchor="start" fill="#E64A19">Model</text>
+  <text x="72.0" y="460.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">Registry alias değişimi: GitOps kümede sürümü çeker.</text>
+  <rect x="620.0" y="380.0" width="540.0" height="240.0" rx="16" fill="#C62828" stroke="none" stroke-width="0" opacity="0.12"/>
+  <rect x="620.0" y="380.0" width="12.0" height="240.0" rx="6" fill="#C62828" stroke="none" stroke-width="0"/>
+  <text x="652.0" y="422.0" font-size="20" font-weight="700" text-anchor="start" fill="#C62828">İzleme</text>
+  <text x="652.0" y="460.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">Drift veya SLO ihlali: retraining ya da rollback.</text>
+  <text x="40.0" y="656.0" font-size="13" font-weight="500" text-anchor="start" class="d-muted">Tek pipeline her değişikliği taşıyamaz.</text>
+</svg>

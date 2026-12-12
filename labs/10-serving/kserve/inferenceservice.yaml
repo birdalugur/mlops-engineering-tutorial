@@ -1,0 +1,19 @@
+apiVersion: serving.kserve.io/v1beta1
+kind: InferenceService
+metadata:
+  name: ticket-priority
+  namespace: ml-prod
+spec:
+  predictor:
+    containers:
+      - name: kserve-container
+        image: ghcr.io/birdalugur/ticket-priority:0.1.0
+        ports:
+          - containerPort: 8080
+        resources:
+          requests:
+            cpu: "100m"
+            memory: 256Mi
+          limits:
+            cpu: "1"
+            memory: 1Gi

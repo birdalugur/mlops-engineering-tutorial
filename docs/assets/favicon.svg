@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>MLOps favicon</title>
+  <desc>Küçük logo</desc>
+  <defs>
+    <marker id="favicon-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3F51B5"/>
+    </marker>
+  </defs>
+  
+<style>
+  .d-bg { fill: var(--diagram-bg, #F6F7FB); }
+  .d-fg { fill: var(--diagram-fg, #1B2437); }
+  .d-muted { fill: var(--diagram-muted, #4A5568); }
+  .d-line { stroke: var(--diagram-line, #C5CDD8); }
+  .d-cardstroke { stroke: var(--diagram-stroke, #D5DBE6); }
+  text { font-family: Inter, Roboto, "Segoe UI", system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg:not(.svg-inline) .d-bg { fill: #1B2130; }
+    svg:not(.svg-inline) .d-fg { fill: #E8EAF0; }
+    svg:not(.svg-inline) .d-muted { fill: #C5CAD6; }
+    svg:not(.svg-inline) .d-line { stroke: #3A4458; }
+    svg:not(.svg-inline) .d-cardstroke { stroke: #3A4458; }
+  }
+</style>
+
+  <rect x="0.0" y="0.0" width="64.0" height="64.0" rx="14" fill="#3F51B5" stroke="none" stroke-width="0"/>
+  <circle cx="18.0" cy="34.0" r="5.0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+  <circle cx="32.0" cy="20.0" r="5.0" fill="#00838F" stroke="none" stroke-width="0"/>
+  <circle cx="46.0" cy="34.0" r="5.0" fill="#E64A19" stroke="none" stroke-width="0"/>
+  <line x1="23.0" y1="34.0" x2="28.0" y2="22.0" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="36.0" y1="22.0" x2="41.0" y2="34.0" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+</svg>

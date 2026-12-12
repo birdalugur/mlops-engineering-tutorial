@@ -1,0 +1,21 @@
+[project]
+name = "mlops-engineering-tutorial"
+version = "1.0.0"
+description = "Üretim odaklı Türkçe MLOps, LLMOps ve ML Platform Engineering eğitimi"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "mkdocs-material==9.8.2",
+  "pyyaml>=6.0.2",
+]
+
+[project.optional-dependencies]
+compat = ["zensical==0.1.6"]
+dev = ["pytest>=8.3.0", "pydantic>=2.10", "pydantic-settings>=2.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["labs", "capstone", "tools"]
+pythonpath = ["labs/02-temeller/src"]
+
+[tool.uv]
+package = false

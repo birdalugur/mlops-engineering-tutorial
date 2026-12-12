@@ -1,0 +1,11 @@
+model_list:
+  - model_name: ticket-assistant
+    litellm_params:
+      model: openai/local-model
+      api_base: http://vllm:8000/v1
+      api_key: os.environ/LITELLM_LOCAL_KEY
+router_settings:
+  routing_strategy: simple-shuffle
+  num_retries: 1
+general_settings:
+  max_budget: 25
