@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="364" viewBox="0 0 1200 364" role="img">
+  <title>Trajectory eval örneği</title>
+  <desc>Yanlış araç, doğru cümleyle gizlenebilir.</desc>
+  <defs>
+    <marker id="s193trajectory-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3F51B5"/>
+    </marker>
+  </defs>
+  
+<style>
+  .d-bg { fill: var(--diagram-bg, #F6F7FB); }
+  .d-fg { fill: var(--diagram-fg, #1B2437); }
+  .d-muted { fill: var(--diagram-muted, #4A5568); }
+  .d-line { stroke: var(--diagram-line, #C5CDD8); }
+  .d-cardstroke { stroke: var(--diagram-stroke, #D5DBE6); }
+  text { font-family: Inter, Roboto, "Segoe UI", system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg:not(.svg-inline) .d-bg { fill: #1B2130; }
+    svg:not(.svg-inline) .d-fg { fill: #E8EAF0; }
+    svg:not(.svg-inline) .d-muted { fill: #C5CAD6; }
+    svg:not(.svg-inline) .d-line { stroke: #3A4458; }
+    svg:not(.svg-inline) .d-cardstroke { stroke: #3A4458; }
+  }
+</style>
+
+  <rect x="0.0" y="0.0" width="1200.0" height="364.0" rx="0" fill="#F6F7FB" stroke="none" stroke-width="0" class="d-bg"/>
+  <rect x="8.0" y="8.0" width="1184.0" height="348.0" rx="16" fill="none" stroke="#D5DBE6" stroke-width="1.5" class="d-cardstroke"/>
+  <text x="40.0" y="48.0" font-size="26" font-weight="700" text-anchor="start" class="d-fg">Trajectory eval örneği</text>
+  <text x="40.0" y="76.0" font-size="15" font-weight="400" text-anchor="start" class="d-muted">Başarı, yalnızca son cevaba bakmaz</text>
+  <rect x="40.0" y="110.0" width="1120.0" height="44.0" rx="10" fill="#3F51B5" stroke="none" stroke-width="0"/>
+  <text x="180.0" y="138.0" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">Adım</text>
+  <text x="460.0" y="138.0" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">Beklenen</text>
+  <text x="740.0" y="138.0" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">Gözlenen</text>
+  <text x="1020.0" y="138.0" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">Sonuç</text>
+  <rect x="40.0" y="154.0" width="1120.0" height="52.0" rx="0" fill="#EEF1F8" stroke="none" stroke-width="0"/>
+  <rect x="40.0" y="154.0" width="1120.0" height="52.0" rx="0" fill="#E8EAF6" stroke="none" stroke-width="0" opacity="0.65"/>
+  <text x="52.0" y="176.0" font-size="14" font-weight="700" text-anchor="start" class="d-fg">1</text>
+  <text x="332.0" y="176.0" font-size="14" font-weight="500" text-anchor="start" class="d-fg">ara</text>
+  <text x="612.0" y="176.0" font-size="14" font-weight="500" text-anchor="start" class="d-fg">ara</text>
+  <text x="892.0" y="176.0" font-size="14" font-weight="500" text-anchor="start" class="d-fg">geçti</text>
+  <rect x="40.0" y="206.0" width="1120.0" height="52.0" rx="0" fill="#F6F7FB" stroke="none" stroke-width="0" class="d-bg"/>
+  <text x="52.0" y="228.0" font-size="14" font-weight="700" text-anchor="start" class="d-fg">2</text>
+  <text x="332.0" y="228.0" font-size="14" font-weight="500" text-anchor="start" class="d-fg">oku</text>
+  <text x="612.0" y="228.0" font-size="14" font-weight="500" text-anchor="start" class="d-fg">sil</text>
+  <text x="892.0" y="228.0" font-size="14" font-weight="500" text-anchor="start" class="d-fg">kaldı</text>
+  <rect x="40.0" y="258.0" width="1120.0" height="52.0" rx="0" fill="#EEF1F8" stroke="none" stroke-width="0"/>
+  <rect x="40.0" y="258.0" width="1120.0" height="52.0" rx="0" fill="#E8EAF6" stroke="none" stroke-width="0" opacity="0.65"/>
+  <text x="52.0" y="280.0" font-size="14" font-weight="700" text-anchor="start" class="d-fg">3</text>
+  <text x="332.0" y="280.0" font-size="14" font-weight="500" text-anchor="start" class="d-fg">cevapla</text>
+  <text x="612.0" y="280.0" font-size="14" font-weight="500" text-anchor="start" class="d-fg">cevapla</text>
+  <text x="892.0" y="280.0" font-size="14" font-weight="500" text-anchor="start" class="d-fg">anlamsız</text>
+  <text x="40.0" y="340.0" font-size="13" font-weight="500" text-anchor="start" class="d-muted">Yanlış araç, doğru cümleyle gizlenebilir.</text>
+</svg>

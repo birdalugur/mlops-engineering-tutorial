@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img">
+  <title>İki kez çalıştır, aynı sonuç</title>
+  <desc>Yan etki varsa anahtar ve yazma hedefi sabit olmalı.</desc>
+  <defs>
+    <marker id="s073idempotency-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3F51B5"/>
+    </marker>
+  </defs>
+  
+<style>
+  .d-bg { fill: var(--diagram-bg, #F6F7FB); }
+  .d-fg { fill: var(--diagram-fg, #1B2437); }
+  .d-muted { fill: var(--diagram-muted, #4A5568); }
+  .d-line { stroke: var(--diagram-line, #C5CDD8); }
+  .d-cardstroke { stroke: var(--diagram-stroke, #D5DBE6); }
+  text { font-family: Inter, Roboto, "Segoe UI", system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg:not(.svg-inline) .d-bg { fill: #1B2130; }
+    svg:not(.svg-inline) .d-fg { fill: #E8EAF0; }
+    svg:not(.svg-inline) .d-muted { fill: #C5CAD6; }
+    svg:not(.svg-inline) .d-line { stroke: #3A4458; }
+    svg:not(.svg-inline) .d-cardstroke { stroke: #3A4458; }
+  }
+</style>
+
+  <rect x="0.0" y="0.0" width="1200.0" height="560.0" rx="0" fill="#F6F7FB" stroke="none" stroke-width="0" class="d-bg"/>
+  <rect x="8.0" y="8.0" width="1184.0" height="544.0" rx="16" fill="none" stroke="#D5DBE6" stroke-width="1.5" class="d-cardstroke"/>
+  <text x="40.0" y="48.0" font-size="26" font-weight="700" text-anchor="start" class="d-fg">İki kez çalıştır, aynı sonuç</text>
+  <text x="40.0" y="76.0" font-size="15" font-weight="400" text-anchor="start" class="d-muted">Idempotent adım geri alınabilir</text>
+  <rect x="40.0" y="110.0" width="540.0" height="400.0" rx="16" fill="#C62828" stroke="none" stroke-width="0" opacity="0.12"/>
+  <rect x="620.0" y="110.0" width="540.0" height="400.0" rx="16" fill="#2E7D32" stroke="none" stroke-width="0" opacity="0.12"/>
+  <rect x="40.0" y="110.0" width="540.0" height="48.0" rx="16" fill="#C62828" stroke="none" stroke-width="0"/>
+  <rect x="40.0" y="142.0" width="540.0" height="16.0" rx="0" fill="#C62828" stroke="none" stroke-width="0"/>
+  <rect x="620.0" y="110.0" width="540.0" height="48.0" rx="16" fill="#2E7D32" stroke="none" stroke-width="0"/>
+  <rect x="620.0" y="142.0" width="540.0" height="16.0" rx="0" fill="#2E7D32" stroke="none" stroke-width="0"/>
+  <text x="310.0" y="142.0" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">Kırılgan</text>
+  <text x="890.0" y="142.0" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">Dayanıklı</text>
+  <circle cx="68.0" cy="186.0" r="6.0" fill="#C62828" stroke="none" stroke-width="0"/>
+  <text x="84.0" y="190.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">append tek dosyaya</text>
+  <circle cx="68.0" cy="234.0" r="6.0" fill="#C62828" stroke="none" stroke-width="0"/>
+  <text x="84.0" y="238.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">saat() ile ad</text>
+  <circle cx="68.0" cy="282.0" r="6.0" fill="#C62828" stroke="none" stroke-width="0"/>
+  <text x="84.0" y="286.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">kısmi yazım</text>
+  <circle cx="648.0" cy="186.0" r="6.0" fill="#2E7D32" stroke="none" stroke-width="0"/>
+  <text x="664.0" y="190.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">partition overwrite</text>
+  <circle cx="648.0" cy="234.0" r="6.0" fill="#2E7D32" stroke="none" stroke-width="0"/>
+  <text x="664.0" y="238.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">run_id anahtarı</text>
+  <circle cx="648.0" cy="282.0" r="6.0" fill="#2E7D32" stroke="none" stroke-width="0"/>
+  <text x="664.0" y="286.0" font-size="15" font-weight="500" text-anchor="start" class="d-fg">atomik yayın</text>
+  <text x="40.0" y="536.0" font-size="13" font-weight="500" text-anchor="start" class="d-muted">Yan etki varsa anahtar ve yazma hedefi sabit olmalı.</text>
+</svg>

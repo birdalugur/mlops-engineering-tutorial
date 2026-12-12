@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img">
+  <title>Continuous batching</title>
+  <desc>Statik batch, en yavaş isteği bekler.</desc>
+  <defs>
+    <marker id="s181batching-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3F51B5"/>
+    </marker>
+  </defs>
+  
+<style>
+  .d-bg { fill: var(--diagram-bg, #F6F7FB); }
+  .d-fg { fill: var(--diagram-fg, #1B2437); }
+  .d-muted { fill: var(--diagram-muted, #4A5568); }
+  .d-line { stroke: var(--diagram-line, #C5CDD8); }
+  .d-cardstroke { stroke: var(--diagram-stroke, #D5DBE6); }
+  text { font-family: Inter, Roboto, "Segoe UI", system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg:not(.svg-inline) .d-bg { fill: #1B2130; }
+    svg:not(.svg-inline) .d-fg { fill: #E8EAF0; }
+    svg:not(.svg-inline) .d-muted { fill: #C5CAD6; }
+    svg:not(.svg-inline) .d-line { stroke: #3A4458; }
+    svg:not(.svg-inline) .d-cardstroke { stroke: #3A4458; }
+  }
+</style>
+
+  <rect x="0.0" y="0.0" width="1200.0" height="460.0" rx="0" fill="#F6F7FB" stroke="none" stroke-width="0" class="d-bg"/>
+  <rect x="8.0" y="8.0" width="1184.0" height="444.0" rx="16" fill="none" stroke="#D5DBE6" stroke-width="1.5" class="d-cardstroke"/>
+  <text x="40.0" y="48.0" font-size="26" font-weight="700" text-anchor="start" class="d-fg">Continuous batching</text>
+  <text x="40.0" y="76.0" font-size="15" font-weight="400" text-anchor="start" class="d-muted">İstekler adım sınırında katılır ve ayrılır</text>
+  <line x1="70.0" y1="230.0" x2="1130.0" y2="230.0" stroke="#3F51B5" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="90.0" cy="230.0" r="10.0" fill="#3F51B5" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="90.0" y="160.0" font-size="13" font-weight="700" text-anchor="middle" fill="#3F51B5">t0</text>
+  <text x="90.0" y="182.0" font-size="14" font-weight="700" text-anchor="middle" class="d-fg">İstek A</text>
+  <text x="90.0" y="218.0" font-size="12" font-weight="500" text-anchor="middle" class="d-muted">prefill</text>
+  <circle cx="423.3" cy="230.0" r="10.0" fill="#E64A19" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="423.3" y="280.0" font-size="13" font-weight="700" text-anchor="middle" fill="#3F51B5">t1</text>
+  <text x="423.3" y="302.0" font-size="14" font-weight="700" text-anchor="middle" class="d-fg">A decode</text>
+  <text x="423.3" y="338.0" font-size="12" font-weight="500" text-anchor="middle" class="d-muted">B katılır</text>
+  <circle cx="756.7" cy="230.0" r="10.0" fill="#3F51B5" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="756.7" y="160.0" font-size="13" font-weight="700" text-anchor="middle" fill="#3F51B5">t2</text>
+  <text x="756.7" y="182.0" font-size="14" font-weight="700" text-anchor="middle" class="d-fg">A biter</text>
+  <text x="756.7" y="218.0" font-size="12" font-weight="500" text-anchor="middle" class="d-muted">B sürer</text>
+  <circle cx="1090.0" cy="230.0" r="10.0" fill="#E64A19" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="1090.0" y="280.0" font-size="13" font-weight="700" text-anchor="middle" fill="#3F51B5">t3</text>
+  <text x="1090.0" y="302.0" font-size="14" font-weight="700" text-anchor="middle" class="d-fg">C katılır</text>
+  <text x="1090.0" y="338.0" font-size="12" font-weight="500" text-anchor="middle" class="d-muted">slot boşaldı</text>
+  <text x="40.0" y="436.0" font-size="13" font-weight="500" text-anchor="start" class="d-muted">Statik batch, en yavaş isteği bekler.</text>
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img">
+  <title>Modül 05 — Feature Store</title>
+  <desc>Point-in-time ve Feast.</desc>
+  <defs>
+    <marker id="s05banner-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3F51B5"/>
+    </marker>
+  </defs>
+  
+<style>
+  .d-bg { fill: var(--diagram-bg, #F6F7FB); }
+  .d-fg { fill: var(--diagram-fg, #1B2437); }
+  .d-muted { fill: var(--diagram-muted, #4A5568); }
+  .d-line { stroke: var(--diagram-line, #C5CDD8); }
+  .d-cardstroke { stroke: var(--diagram-stroke, #D5DBE6); }
+  text { font-family: Inter, Roboto, "Segoe UI", system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg:not(.svg-inline) .d-bg { fill: #1B2130; }
+    svg:not(.svg-inline) .d-fg { fill: #E8EAF0; }
+    svg:not(.svg-inline) .d-muted { fill: #C5CAD6; }
+    svg:not(.svg-inline) .d-line { stroke: #3A4458; }
+    svg:not(.svg-inline) .d-cardstroke { stroke: #3A4458; }
+  }
+</style>
+
+  <rect x="0.0" y="0.0" width="1200.0" height="300.0" rx="0" fill="#F6F7FB" stroke="none" stroke-width="0" class="d-bg"/>
+  <rect x="8.0" y="8.0" width="1184.0" height="284.0" rx="16" fill="none" stroke="#D5DBE6" stroke-width="1.5" class="d-cardstroke"/>
+  <rect x="8.0" y="8.0" width="16.0" height="284.0" rx="8" fill="#3F51B5" stroke="none" stroke-width="0"/>
+  <text x="52.0" y="78.0" font-size="15" font-weight="700" text-anchor="start" fill="#3F51B5">MODÜL 05</text>
+  <text x="52.0" y="124.0" font-size="34" font-weight="700" text-anchor="start" class="d-fg">Feature Store</text>
+  <rect x="52.0" y="210.0" width="88.0" height="28.0" rx="14" fill="#00838F" stroke="none" stroke-width="0"/>
+  <text x="96.0" y="229.0" font-size="13" font-weight="700" text-anchor="middle" fill="#FFFFFF">Orta</text>
+  <rect x="100.8" y="210.0" width="88.0" height="28.0" rx="14" fill="#E64A19" stroke="none" stroke-width="0"/>
+  <text x="144.8" y="229.0" font-size="13" font-weight="700" text-anchor="middle" fill="#FFFFFF">6 saat</text>
+  <text x="52.0" y="268.0" font-size="15" font-weight="500" text-anchor="start" class="d-muted">Point-in-time ve Feast.</text>
+</svg>

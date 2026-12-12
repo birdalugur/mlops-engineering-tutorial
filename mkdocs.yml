@@ -1,0 +1,423 @@
+site_name: MLOps Engineering — Türkçe Tutorial
+site_description: Üretim odaklı MLOps, LLMOps ve ML Platform Engineering eğitimi
+site_url: https://birdalugur.github.io/mlops-engineering-tutorial/
+repo_url: https://github.com/birdalugur/mlops-engineering-tutorial
+repo_name: birdalugur/mlops-engineering-tutorial
+edit_uri: edit/main/docs/
+copyright: İçerik CC BY-SA 4.0 · Kod MIT
+
+theme:
+  name: material
+  language: tr
+  logo: assets/svg/logo.svg
+  favicon: assets/favicon.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Koyu moda geç
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Açık moda geç
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.path
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.action.edit
+
+plugins:
+  - search:
+      lang: tr
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path:
+        - docs/includes
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - abbr
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mermaid-zoom.js
+  - javascripts/inline-svg.js
+  - javascripts/progress.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/birdalugur/mlops-engineering-tutorial
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Ana Sayfa: index.md
+  - Nasıl Kullanılır: nasil-kullanilir.md
+
+  - Başlangıç:
+    - Modül 00 — Başlarken:
+      - 00-baslarken/index.md
+      - 00.1 Hedef kitle ve ön koşullar: 00-baslarken/hedef-kitle.md
+      - 00.2 Öğrenme yolları: 00-baslarken/ogrenme-yollari.md
+      - 00.3 Lab ortamı kurulumu: 00-baslarken/kurulum.md
+      - 00.4 Repo yapısı ve çalıştırma: 00-baslarken/repo-yapisi.md
+      - 00.5 Capstone ilerlemesi: 00-baslarken/capstone-ilerleme.md
+      - 00.6 Katkı ve sorun bildirme: 00-baslarken/katki.md
+      - Lab: 00-baslarken/lab.md
+      - Kontrol listesi: 00-baslarken/kontrol-listesi.md
+    - Modül 01 — MLOps'a Giriş:
+      - 01-giris/index.md
+      - 01.1 Gizli teknik borç: 01-giris/gizli-borc.md
+      - 01.2 ML yaşam döngüsü: 01-giris/yasam-dongusu.md
+      - 01.3 DevOps ve MLOps: 01-giris/devops-farki.md
+      - 01.4 Roller ve RACI: 01-giris/roller.md
+      - 01.5 Olgunluk modelleri: 01-giris/olgunluk.md
+      - 01.6 Araç manzarası: 01-giris/arac-manzarasi.md
+      - 01.7 Başarı metrikleri: 01-giris/basari-metrikleri.md
+      - 01.8 LLMOps ön bakış: 01-giris/llmops-onbakis.md
+      - Lab: 01-giris/lab.md
+      - Kontrol listesi: 01-giris/kontrol-listesi.md
+  - Temeller:
+    - Modül 02 — Mühendislik Temelleri:
+      - 02-temeller/index.md
+      - 02.1 Python proje yapısı: 02-temeller/python-proje.md
+      - 02.2 Kod kalitesi: 02-temeller/kod-kalitesi.md
+      - 02.3 Notebook'tan pakete: 02-temeller/notebook-paket.md
+      - 02.4 Git: 02-temeller/git.md
+      - 02.5 Linux ve ağ: 02-temeller/linux.md
+      - 02.6 Docker: 02-temeller/docker.md
+      - 02.7 Docker Compose: 02-temeller/compose.md
+      - 02.8 12-Factor ve sırlar: 02-temeller/oniki-faktor.md
+      - 02.9 Tekrarlanabilirlik: 02-temeller/tekrarlanabilirlik.md
+      - Lab: 02-temeller/lab.md
+      - Kontrol listesi: 02-temeller/kontrol-listesi.md
+    - Modül 03 — ML Sistem Tasarımı:
+      - 03-sistem-tasarimi/index.md
+      - 03.1 Problem çerçeveleme: 03-sistem-tasarimi/problem-cerceveleme.md
+      - 03.2 Gereksinimler: 03-sistem-tasarimi/gereksinimler.md
+      - 03.3 Metrikler: 03-sistem-tasarimi/metrikler.md
+      - 03.4 Mimari desenler: 03-sistem-tasarimi/mimari-desenler.md
+      - 03.5 Gecikme ve SLO: 03-sistem-tasarimi/gecikme-slo.md
+      - 03.6 Veri akışı ve skew: 03-sistem-tasarimi/veri-akisi.md
+      - 03.7 Maliyet: 03-sistem-tasarimi/maliyet.md
+      - 03.8 Design Doc ve ADR: 03-sistem-tasarimi/design-doc.md
+      - 03.9 Vaka çalışmaları: 03-sistem-tasarimi/vakalar.md
+      - Lab: 03-sistem-tasarimi/lab.md
+      - Kontrol listesi: 03-sistem-tasarimi/kontrol-listesi.md
+  - Veri ve Model:
+    - Modül 04 — Veri Yönetimi:
+      - 04-veri/index.md
+      - 04.1 Ingestion ve tablo formatları: 04-veri/ingestion.md
+      - 04.2 Veri versiyonlama: 04-veri/versiyonlama.md
+      - 04.3 Veri kalitesi: 04-veri/kalite.md
+      - 04.4 Veri sözleşmeleri: 04-veri/sozlesmeler.md
+      - 04.5 Etiketleme: 04-veri/etiketleme.md
+      - 04.6 Bölme stratejileri: 04-veri/bolme.md
+      - 04.7 Veri seti dokümantasyonu: 04-veri/dokumantasyon.md
+      - 04.8 Gizlilik: 04-veri/gizlilik.md
+      - 04.9 Veri-merkezli AI: 04-veri/veri-merkezli-ai.md
+      - Lab: 04-veri/lab.md
+      - Kontrol listesi: 04-veri/kontrol-listesi.md
+    - Modül 05 — Feature Store:
+      - 05-feature-store/index.md
+      - 05.1 Feature engineering desenleri: 05-feature-store/feature-desenleri.md
+      - 05.2 Point-in-time ve skew: 05-feature-store/point-in-time.md
+      - 05.3 Feature Store kavramı: 05-feature-store/kavram.md
+      - 05.4 Feast: 05-feature-store/feast.md
+      - 05.5 Alternatifler: 05-feature-store/alternatifler.md
+      - 05.6 Streaming özellikler: 05-feature-store/streaming.md
+      - 05.7 Sahiplik ve lineage: 05-feature-store/sahiplik.md
+      - 05.8 Embedding ve vektör: 05-feature-store/embedding.md
+      - Lab: 05-feature-store/lab.md
+      - Kontrol listesi: 05-feature-store/kontrol-listesi.md
+    - Modül 06 — Deney Takibi:
+      - 06-deney-takibi/index.md
+      - 06.1 Neden deney takibi: 06-deney-takibi/neden.md
+      - 06.2 MLflow Tracking: 06-deney-takibi/mlflow-tracking.md
+      - 06.3 MLflow 3: 06-deney-takibi/mlflow-3.md
+      - 06.4 Alternatifler: 06-deney-takibi/alternatifler.md
+      - 06.5 Hiperparametre arama: 06-deney-takibi/hpo.md
+      - 06.6 Lineage: 06-deney-takibi/lineage.md
+      - 06.7 Değerlendirme disiplini: 06-deney-takibi/degerlendirme.md
+      - 06.8 Açıklanabilirlik: 06-deney-takibi/aciklanabilirlik.md
+      - 06.9 Takım iş akışı: 06-deney-takibi/is-akisi.md
+      - Lab: 06-deney-takibi/lab.md
+      - Kontrol listesi: 06-deney-takibi/kontrol-listesi.md
+    - Modül 07 — Pipeline Orkestrasyonu:
+      - 07-orkestrasyon/index.md
+      - 07.1 Orkestrasyon kavramları: 07-orkestrasyon/kavramlar.md
+      - 07.2 Apache Airflow: 07-orkestrasyon/airflow.md
+      - 07.3 Prefect: 07-orkestrasyon/prefect.md
+      - 07.4 Dagster: 07-orkestrasyon/dagster.md
+      - 07.5 Kubernetes-native hatlar: 07-orkestrasyon/k8s-native.md
+      - 07.6 Araç seçimi: 07-orkestrasyon/arac-secimi.md
+      - 07.7 ML pipeline deseni: 07-orkestrasyon/ml-pipeline.md
+      - 07.8 Test ve ortam: 07-orkestrasyon/test-ortam.md
+      - 07.9 Retraining: 07-orkestrasyon/retraining.md
+      - 07.10 Hata yönetimi: 07-orkestrasyon/hata-yonetimi.md
+      - Lab: 07-orkestrasyon/lab.md
+      - Kontrol listesi: 07-orkestrasyon/kontrol-listesi.md
+    - Modül 08 — Registry ve Paketleme:
+      - 08-registry-paketleme/index.md
+      - 08.1 Model Registry: 08-registry-paketleme/registry.md
+      - 08.2 Registry ürünleri: 08-registry-paketleme/mlflow-registry.md
+      - 08.3 Model formatları: 08-registry-paketleme/formatlar.md
+      - 08.4 Paketleme: 08-registry-paketleme/paketleme.md
+      - 08.5 Model Card ve imza: 08-registry-paketleme/model-card.md
+      - 08.6 Artefakt depoları: 08-registry-paketleme/depolar.md
+      - 08.7 Promotion kapıları: 08-registry-paketleme/promotion.md
+      - 08.8 Rollback: 08-registry-paketleme/rollback.md
+      - Lab: 08-registry-paketleme/lab.md
+      - Kontrol listesi: 08-registry-paketleme/kontrol-listesi.md
+  - Operasyon:
+    - Modül 09 — CI/CD/CT ve GitOps:
+      - 09-cicd-ct/index.md
+      - 09.1 ML için CI/CD farkı: 09-cicd-ct/farklar.md
+      - 09.2 GitHub Actions: 09-cicd-ct/github-actions.md
+      - 09.3 CML ile PR raporu: 09-cicd-ct/cml.md
+      - 09.4 Sürekli dağıtım: 09-cicd-ct/cd.md
+      - 09.5 GitOps: 09-cicd-ct/gitops.md
+      - 09.6 Continuous Training: 09-cicd-ct/ct.md
+      - 09.7 Sürümleme: 09-cicd-ct/release.md
+      - 09.8 Pipeline güvenliği: 09-cicd-ct/pipeline-guvenlik.md
+      - 09.9 CI maliyeti ve hız: 09-cicd-ct/maliyet-hiz.md
+      - Lab: 09-cicd-ct/lab.md
+      - Kontrol listesi: 09-cicd-ct/kontrol-listesi.md
+    - Modül 10 — Model Serving:
+      - 10-serving/index.md
+      - 10.1 Serving desenleri: 10-serving/desenler.md
+      - 10.2 FastAPI: 10-serving/fastapi.md
+      - 10.3 Model sunucuları: 10-serving/model-sunuculari.md
+      - 10.4 KServe: 10-serving/kserve.md
+      - 10.5 Performans: 10-serving/performans.md
+      - 10.6 Deployment stratejileri: 10-serving/deployment-stratejileri.md
+      - 10.7 Trafik yönetimi: 10-serving/trafik.md
+      - 10.8 Autoscaling: 10-serving/autoscaling.md
+      - 10.9 Batch scoring: 10-serving/batch.md
+      - 10.10 Servis sözleşmeleri: 10-serving/sozlesmeler.md
+      - Lab: 10-serving/lab.md
+      - Kontrol listesi: 10-serving/kontrol-listesi.md
+    - Modül 11 — Kubernetes ve IaC:
+      - 11-altyapi/index.md
+      - 11.1 Kubernetes temelleri: 11-altyapi/k8s-temeller.md
+      - 11.2 Helm ve Kustomize: 11-altyapi/helm-kustomize.md
+      - 11.3 ML yığını: 11-altyapi/ml-yigini.md
+      - 11.4 Ağ, depolama, kimlik: 11-altyapi/ag-depolama-kimlik.md
+      - 11.5 Altyapı olarak kod: 11-altyapi/iac.md
+      - 11.6 Bulut ML platformları: 11-altyapi/bulut-ml.md
+      - 11.7 Avrupa ve Kanada: 11-altyapi/avrupa-kanada.md
+      - 11.8 Ölçekleme: 11-altyapi/olcekleme.md
+      - 11.9 Sorun giderme: 11-altyapi/troubleshooting.md
+      - 11.10 Güvenilirlik: 11-altyapi/guvenilirlik.md
+      - Lab: 11-altyapi/lab.md
+      - Kontrol listesi: 11-altyapi/kontrol-listesi.md
+    - Modül 12 — İzleme ve Drift:
+      - 12-izleme/index.md
+      - 12.1 Başarısızlık türleri: 12-izleme/basarisizlik.md
+      - 12.2 Metrik, log, trace: 12-izleme/uc-ayak.md
+      - 12.3 Servis metrikleri: 12-izleme/servis-metrikleri.md
+      - 12.4 Drift: 12-izleme/drift.md
+      - 12.5 Evidently ve alternatifler: 12-izleme/evidently.md
+      - 12.6 Etiket gecikmesi: 12-izleme/etiket-gecikmesi.md
+      - 12.7 İş metriği: 12-izleme/is-metrigi.md
+      - 12.8 Alarm tasarımı: 12-izleme/alarm.md
+      - 12.9 Aksiyon: 12-izleme/aksiyon.md
+      - 12.10 Olay yönetimi: 12-izleme/olay.md
+      - 12.11 Tahmin kaydı: 12-izleme/prediction-logging.md
+      - Lab: 12-izleme/lab.md
+      - Kontrol listesi: 12-izleme/kontrol-listesi.md
+    - Modül 13 — Test ve Kalite:
+      - 13-test/index.md
+      - 13.1 ML Test Score: 13-test/test-skoru.md
+      - 13.2 Veri ve özellik testleri: 13-test/veri-testleri.md
+      - 13.3 Model testleri: 13-test/model-testleri.md
+      - 13.4 Adalet: 13-test/adalet.md
+      - 13.5 Dayanıklılık: 13-test/dayaniklilik.md
+      - 13.6 Performans testleri: 13-test/performans-testleri.md
+      - 13.7 Üretimde test: 13-test/uretimde-test.md
+      - 13.8 Golden dataset: 13-test/golden-set.md
+      - 13.9 Chaos engineering: 13-test/chaos.md
+      - Lab: 13-test/lab.md
+      - Kontrol listesi: 13-test/kontrol-listesi.md
+    - Modül 14 — Güvenlik ve Uyumluluk:
+      - 14-guvenlik-governance/index.md
+      - 14.1 Tehdit modeli: 14-guvenlik-governance/tehdit-modeli.md
+      - 14.2 Tedarik zinciri: 14-guvenlik-governance/tedarik-zinciri.md
+      - 14.3 Kimlik ve erişim: 14-guvenlik-governance/kimlik.md
+      - 14.4 Ağ ve çalışma zamanı: 14-guvenlik-governance/ag-runtime.md
+      - 14.5 Veri gizliliği: 14-guvenlik-governance/gizlilik.md
+      - 14.6 EU AI Act: 14-guvenlik-governance/eu-ai-act.md
+      - 14.7 Kanada ve Türkiye: 14-guvenlik-governance/kanada-turkiye.md
+      - 14.8 Risk çerçeveleri: 14-guvenlik-governance/risk-yonetimi.md
+      - 14.9 Denetim izi: 14-guvenlik-governance/denetim.md
+      - 14.10 Sorumlu AI: 14-guvenlik-governance/sorumlu-ai.md
+      - Lab: 14-guvenlik-governance/lab.md
+      - Kontrol listesi: 14-guvenlik-governance/kontrol-listesi.md
+  - Platform:
+    - Modül 15 — ML Platform:
+      - 15-platform/index.md
+      - 15.1 Platform as a Product: 15-platform/platform-as-product.md
+      - 15.2 İç geliştirici platformu: 15-platform/idp.md
+      - 15.3 Referans mimari: 15-platform/referans-mimari.md
+      - 15.4 Çok kiracılık: 15-platform/cok-kiracilik.md
+      - 15.5 Geliştirme ortamları: 15-platform/notebook.md
+      - 15.6 Platform API: 15-platform/platform-api.md
+      - 15.7 Build, buy, yönetilen: 15-platform/build-vs-buy.md
+      - 15.8 Platform güvenilirliği: 15-platform/guvenilirlik.md
+      - 15.9 Organizasyon: 15-platform/organizasyon.md
+      - Lab: 15-platform/lab.md
+      - Kontrol listesi: 15-platform/kontrol-listesi.md
+    - Modül 16 — GPU ve FinOps:
+      - 16-gpu-finops/index.md
+      - 16.1 GPU temelleri: 16-gpu-finops/gpu-temeller.md
+      - 16.2 Kubernetes'te GPU: 16-gpu-finops/k8s-gpu.md
+      - 16.3 İş kuyruğu: 16-gpu-finops/kuyruk.md
+      - 16.4 Dağıtık eğitim: 16-gpu-finops/dagitik-egitim.md
+      - 16.5 Checkpoint: 16-gpu-finops/checkpoint.md
+      - 16.6 Eğitim verimliliği: 16-gpu-finops/verimlilik.md
+      - 16.7 GPU izleme: 16-gpu-finops/izleme.md
+      - 16.8 FinOps: 16-gpu-finops/finops.md
+      - 16.9 Sürdürülebilirlik: 16-gpu-finops/surdurulebilirlik.md
+      - 16.10 GPU bulutları: 16-gpu-finops/gpu-bulut.md
+      - Lab: 16-gpu-finops/lab.md
+      - Kontrol listesi: 16-gpu-finops/kontrol-listesi.md
+  - LLMOps:
+    - Modül 17 — LLMOps Uygulama:
+      - 17-llmops-uygulama/index.md
+      - 17.1 MLOps ve LLMOps: 17-llmops-uygulama/mlops-vs-llmops.md
+      - 17.2 Uygulama mimarileri: 17-llmops-uygulama/mimariler.md
+      - 17.3 Prompt yönetimi: 17-llmops-uygulama/prompt.md
+      - 17.4 RAG işletimi: 17-llmops-uygulama/rag.md
+      - 17.5 Değerlendirme: 17-llmops-uygulama/eval.md
+      - 17.6 LLM observability: 17-llmops-uygulama/observability.md
+      - 17.7 Guardrails: 17-llmops-uygulama/guardrails.md
+      - 17.8 Hallucination: 17-llmops-uygulama/hallucination.md
+      - 17.9 Önbellek ve maliyet: 17-llmops-uygulama/onbellek.md
+      - 17.10 LLM CI/CD: 17-llmops-uygulama/cicd.md
+      - Lab: 17-llmops-uygulama/lab.md
+      - Kontrol listesi: 17-llmops-uygulama/kontrol-listesi.md
+    - Modül 18 — LLM Serving:
+      - 18-llmops-altyapi/index.md
+      - 18.1 Inference temelleri: 18-llmops-altyapi/inference-temeller.md
+      - 18.2 Model sunucuları: 18-llmops-altyapi/sunucular.md
+      - 18.3 Kubernetes'te LLM: 18-llmops-altyapi/k8s-serving.md
+      - 18.4 Nicemleme: 18-llmops-altyapi/quantization.md
+      - 18.5 Autoscaling: 18-llmops-altyapi/autoscaling.md
+      - 18.6 Fine-tuning operasyonu: 18-llmops-altyapi/fine-tuning.md
+      - 18.7 LLM Gateway: 18-llmops-altyapi/gateway.md
+      - 18.8 Maliyet: 18-llmops-altyapi/maliyet.md
+      - 18.9 Çok modelli topoloji: 18-llmops-altyapi/cok-model.md
+      - 18.10 Veri egemenliği: 18-llmops-altyapi/veri-egemenligi.md
+      - Lab: 18-llmops-altyapi/lab.md
+      - Kontrol listesi: 18-llmops-altyapi/kontrol-listesi.md
+    - Modül 19 — AgentOps:
+      - 19-agentops/index.md
+      - 19.1 Agent mimarileri: 19-agentops/mimariler.md
+      - 19.2 Çerçeveler ve işletim: 19-agentops/cerceveler.md
+      - 19.3 Değerlendirme: 19-agentops/degerlendirme.md
+      - 19.4 Gözlemlenebilirlik: 19-agentops/gozlemlenebilirlik.md
+      - 19.5 Güvenlik: 19-agentops/guvenlik.md
+      - 19.6 Hafıza: 19-agentops/hafiza.md
+      - 19.7 Dağıtım: 19-agentops/dagitim.md
+      - 19.8 Maliyet: 19-agentops/maliyet.md
+      - Lab: 19-agentops/lab.md
+      - Kontrol listesi: 19-agentops/kontrol-listesi.md
+  - Kariyer ve Capstone:
+    - Modül 20 — Kariyer:
+      - 20-kariyer/index.md
+      - 20.1 Rol manzarası: 20-kariyer/roller.md
+      - 20.2 Bölgesel notlar: 20-kariyer/bolgeler.md
+      - 20.3 Sertifikalar: 20-kariyer/sertifikalar.md
+      - 20.4 Portfolyo: 20-kariyer/portfolyo.md
+      - 20.5 Mülakat: 20-kariyer/mulakat.md
+      - 20.6 CV ve topluluk: 20-kariyer/cv.md
+      - 20.7 12 haftalık plan: 20-kariyer/plan.md
+      - Lab: 20-kariyer/lab.md
+      - Kontrol listesi: 20-kariyer/kontrol-listesi.md
+    - Modül 21 — Capstone:
+      - 21-capstone/index.md
+      - 21.1 Tasarım: 21-capstone/tasarim.md
+      - 21.2 Repo ve CI: 21-capstone/repo-ci.md
+      - 21.3 Veri hattı: 21-capstone/veri.md
+      - 21.4 Özellik ve eğitim: 21-capstone/feature-egitim.md
+      - 21.5 Registry ve imza: 21-capstone/registry.md
+      - 21.6 GitOps yayın: 21-capstone/gitops-deploy.md
+      - 21.7 İzleme: 21-capstone/izleme.md
+      - 21.8 RAG ve gateway: 21-capstone/rag.md
+      - 21.9 Uyumluluk: 21-capstone/uyumluluk.md
+      - 21.10 Maliyet ve SLO: 21-capstone/maliyet-slo.md
+      - 21.11 Sunum ve tatbikat: 21-capstone/sunum.md
+      - 21.12 Rubrik: 21-capstone/rubrik.md
+      - Lab: 21-capstone/lab.md
+      - Kontrol listesi: 21-capstone/kontrol-listesi.md
+  - Ek:
+    - ek/sozluk.md
+    - Kaynaklar: ek/kaynaklar.md
+    - Sık sorulan sorular: ek/sss.md
+    - Sürüm tablosu: ek/surum-tablosu.md
+    - Şablonlar: ek/sablonlar.md
+    - Cheat sheet'ler:
+      - ek/cheatsheets/index.md
+      - Docker: ek/cheatsheets/docker.md
+      - kubectl: ek/cheatsheets/kubectl.md
+      - Helm: ek/cheatsheets/helm.md
+      - Git: ek/cheatsheets/git.md
+      - MLflow: ek/cheatsheets/mlflow.md
+      - Feast: ek/cheatsheets/feast.md
+      - DVC: ek/cheatsheets/dvc.md
+      - Airflow: ek/cheatsheets/airflow.md
+      - Terraform: ek/cheatsheets/terraform.md
+      - vLLM: ek/cheatsheets/vllm.md
+    - Karşılaştırma:
+      - ek/karsilastirma/index.md
+      - Deney takibi: ek/karsilastirma/deney-takibi.md
+      - Orkestrasyon: ek/karsilastirma/orkestrasyon.md
+      - Serving: ek/karsilastirma/serving.md
+      - Feature Store: ek/karsilastirma/feature-store.md
+      - Vektör veritabanı: ek/karsilastirma/vektor-db.md
+      - LLM gözlemlenebilirliği: ek/karsilastirma/llm-observability.md
