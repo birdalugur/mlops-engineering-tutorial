@@ -9,6 +9,6 @@ updates:
     schedule:
       interval: monthly
   - package-ecosystem: docker
-    directory: /labs
+    directory: /labs/02-temeller
     schedule:
       interval: monthly
