@@ -28,11 +28,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Bağımlılıklar
+        run: python -m pip install --disable-pip-version-check pytest pydantic pydantic-settings pyyaml
       - name: Sözdizimi
         run: |
           python -m compileall -q labs capstone tools
           python tools/check_labs.py
       - name: Birim testler
-        run: |
-          python -m pip install --disable-pip-version-check pytest pydantic pydantic-settings pyyaml
-          python -m pytest -q labs capstone
+        run: python -m pytest -q labs capstone
