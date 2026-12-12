@@ -488,6 +488,7 @@ EK_PAGES = [
     ("ek/sss.md", "Sık sorulan sorular"),
     ("ek/surum-tablosu.md", "Sürüm tablosu"),
     ("ek/sablonlar.md", "Şablonlar"),
+    ("ek/gorseller.md", "Şekil dizini"),
     ("ek/cheatsheets/index.md", "Cheat sheet'ler"),
     ("ek/cheatsheets/docker.md", "Docker"),
     ("ek/cheatsheets/kubectl.md", "kubectl"),

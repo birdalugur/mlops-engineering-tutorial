@@ -1,0 +1,15 @@
+name: Hata
+description: Yanlış komut, kırık lab veya hatalı teknik ifade
+title: "fix: "
+body:
+  - type: textarea
+    attributes:
+      label: Sayfa veya dosya
+      description: Yol ve beklediğin davranış
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Gördüğün
+    validations:
+      required: true

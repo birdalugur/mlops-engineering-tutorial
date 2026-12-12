@@ -1,0 +1,8 @@
+backendStore:
+  postgres:
+    enabled: true
+    host: postgres
+artifactRoot:
+  s3:
+    enabled: true
+    bucket: mlflow

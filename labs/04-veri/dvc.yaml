@@ -1,0 +1,8 @@
+stages:
+  validate:
+    cmd: python quality.py
+    deps:
+      - quality.py
+      - ../../data/tickets.csv
+    outs:
+      - reports/quality.json

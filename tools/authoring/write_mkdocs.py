@@ -102,6 +102,9 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/birdalugur/mlops-engineering-tutorial
 
+exclude_docs: |
+  includes/**
+
 validation:
   omitted_files: warn
   absolute_links: warn
@@ -143,6 +146,7 @@ def build() -> str:
     lines.append("    - Sık sorulan sorular: ek/sss.md")
     lines.append("    - Sürüm tablosu: ek/surum-tablosu.md")
     lines.append("    - Şablonlar: ek/sablonlar.md")
+    lines.append("    - Şekil dizini: ek/gorseller.md")
     lines.append("    - Cheat sheet'ler:")
     for path, title in EK_PAGES:
         if not path.startswith("ek/cheatsheets/"):
