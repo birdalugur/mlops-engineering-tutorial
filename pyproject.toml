@@ -5,7 +5,7 @@ description = "Üretim odaklı Türkçe MLOps, LLMOps ve ML Platform Engineering
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-  "mkdocs-material==9.8.2",
+  "mkdocs-material==9.8.3",
   "pyyaml>=6.0.2",
 ]
 
